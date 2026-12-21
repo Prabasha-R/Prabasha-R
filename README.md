@@ -35,7 +35,7 @@
 
 ## 📈 GitHub Statistics
 
-![Profile Views](https://komarev.com/ghpvc/?username=Prabasha-R&color=blueviolet&style=for-the-badge)
+![![Profile Views](https://komarev.com/ghpvc/?username=Prabasha-R&color=blueviolet&style=for-the-badge)
 
 ![Followers](https://img.shields.io/github/followers/Prabasha-R?style=for-the-badge)
 
