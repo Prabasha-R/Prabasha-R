@@ -1,5 +1,11 @@
 
-# Hi there 👋 I'm Prabasha!
+
+<h1 align="center">Hi 👋, I'm Prabasha</h1>
+
+<h3 align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=9B59B6&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub+Profile!;I'm+a+Passionate+Developer;" alt="Typing SVG" />
+</h3>
+
 
 🎓 Undergraduate Student | 💻 Software Developer
 
@@ -53,6 +59,12 @@
   <img src="https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white"/>
   <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
 </p>
+
+
+
+
+
+
 
 
 
