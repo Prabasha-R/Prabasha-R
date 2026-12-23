@@ -55,17 +55,6 @@
 </p>
 
 
-## 📊 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Prabasha-R&show_icons=true&theme=tokyonight)
-
-## 💻 Most Used Languages
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Prabasha-R&layout=compact&theme=tokyonight)
-
-## 🔥 GitHub Streak
-
-![GitHub Streak](https://streak-stats.demolab.com?user=Prabasha-R&theme=tokyonight)
 
 ---
 ✨ Keep Learning | Keep Building | Keep Growing
