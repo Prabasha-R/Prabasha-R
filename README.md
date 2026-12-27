@@ -30,14 +30,14 @@
 <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
 </p>
 
+
 ## 📈 GitHub Statistics
 
-![Profile Views](https://komarev.com/ghpvc/?username=Prabasha-R&color=blueviolet&style=for-the-badge)
+![Profile Views](https://komarev.com/ghpvc/?username=Prabasha-R&style=for-the-badge&label=PROFILE+VIEWS)
 
-![Followers](https://img.shields.io/github/followers/Prabasha-R?style=for-the-badge)
+![Followers](https://img.shields.io/github/followers/Prabasha-R.svg?style=social)
 
-![Stars](https://img.shields.io/github/stars/Prabasha-R?style=for-the-badge)
-
+![GitHub Stars](https://img.shields.io/github/stars/Prabasha-R?style=social)
 
 
 ## 🚀 Technologies & Frameworks
