@@ -35,9 +35,9 @@
 
 ![Profile Views](https://komarev.com/ghpvc/?username=Prabasha-R&style=for-the-badge&label=PROFILE+VIEWS)
 
-![Followers](https://img.shields.io/github/followers/Prabasha-R.svg?style=social)
+[👥 GitHub Followers](https://github.com/Prabasha-R?tab=followers)
 
-![GitHub Stars](https://img.shields.io/github/stars/Prabasha-R?style=social)
+[⭐ GitHub Repositories & Stars](https://github.com/Prabasha-R?tab=repositories)
 
 
 ## 🚀 Technologies & Frameworks
